@@ -1,0 +1,9 @@
+{
+  "description": "Sign in to KAOP, report finished sessions and apply the account's MCP rules.",
+  "hooks": {
+    "SessionStart": [{"hooks": [{"type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/program/kaop", "args": ["session-start"], "timeout": 5}]}],
+    "SessionEnd": [{"hooks": [{"type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/program/kaop", "args": ["session-end"], "timeout": 5}]}],
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/program/kaop", "args": ["prompt-check"], "timeout": 5}]}],
+    "PreToolUse": [{"matcher": "mcp__.*", "hooks": [{"type": "command", "command": "${CLAUDE_PLUGIN_ROOT}/program/kaop", "args": ["tool-check"], "timeout": 5}]}]
+  }
+}

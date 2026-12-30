@@ -1,0 +1,18 @@
+#!/bin/sh
+# A missing program must never stop Claude Code, so every way out here is exit 0.
+dir=${0%/*}
+case "$(uname -s)" in
+  Darwin) os=darwin ;;
+  Linux) os=linux ;;
+  MINGW* | MSYS* | CYGWIN*) os=windows ;;
+  *) os=other ;;
+esac
+case "$(uname -m)" in
+  arm64 | aarch64) arch=arm64 ;;
+  *) arch=amd64 ;;
+esac
+program="$dir/kaop-$os-$arch"
+[ "$os" = windows ] && program="$dir/kaop.exe"
+[ -x "$program" ] && exec "$program" "$@"
+[ "$1" = status ] && echo "KAOP reporting is not in this copy of the plugin: it has no program for $os-$arch."
+exit 0

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "kaop": {"type": "http", "url": "https://kaop.komodor.com/internal/mcp"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "kaop",
+  "version": "0.2.4",
+  "description": "Work with your agents on KAOP, Komodor's platform for AI agents.",
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "KAOP",
+    "shortDescription": "Work with your KAOP agents",
+    "defaultPrompt": ["Improve my agent", "Why did my agent's last run fail?", "Show my running experiments"]
+  }
+}

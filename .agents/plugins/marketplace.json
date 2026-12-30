@@ -1,0 +1,10 @@
+{
+  "name": "komodor",
+  "interface": {"displayName": "Komodor"},
+  "plugins": [{
+    "name": "kaop",
+    "source": {"source": "local", "path": "./plugins/kaop"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Developer Tools"
+  }]
+}

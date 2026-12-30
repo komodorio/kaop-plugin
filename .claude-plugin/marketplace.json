@@ -1,0 +1,16 @@
+{
+  "name": "komodor",
+  "owner": {
+    "name": "Komodor"
+  },
+  "metadata": {
+    "description": "Komodor plugins for local agent workflows."
+  },
+  "plugins": [
+    {
+      "name": "kaop",
+      "source": "./plugins/kaop",
+      "description": "Connect Claude Code to KAOP, Komodor's platform for AI agents: report sessions, apply your company's MCP rules, and work with your agents."
+    }
+  ]
+}
