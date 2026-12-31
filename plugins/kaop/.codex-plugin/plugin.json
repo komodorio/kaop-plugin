@@ -1,6 +1,6 @@
 {
   "name": "kaop",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Work with your agents on KAOP, Komodor's platform for AI agents.",
   "skills": "./skills/",
   "mcpServers": "./.codex-plugin/mcp.json",

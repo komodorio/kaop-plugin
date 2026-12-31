@@ -12,13 +12,16 @@ Codex: developers can use KAOP's tools from Codex, see [Use KAOP from Codex](../
 
 ## 1. Open the admin menu
 
-[Install the plugin](../README.md#install-the-plugin) in your own Claude Code, run `/mcp`, and sign in to the `kaop` server. Then ask “What can I set up in KAOP?” or use `/kaop:setup`. You get three choices, and pick with the arrow keys and Enter:
+[Install the plugin](../README.md#install-the-plugin) in your own Claude Code, run `/mcp`, and sign in to the `kaop` server. Then ask “What can I set up in KAOP?” or use `/kaop:setup`. You get four choices, and pick with the arrow keys and Enter:
 
 1. **Connect local coding agents to KAOP**: the steps on this page.
 2. **Create a new agent**: start from the catalog, build one from scratch, or connect an agent you already run. It is created as you.
-3. **Is KAOP working?**: who is signed in, whether KAOP answers, and what waits to be sent.
+3. **Set up the AI SRE**: the agent that answers questions about production. The menu shows your source code, monitoring and chat tools as a checklist, and you pick the one to connect. Once all three are connected, it deploys the AI SRE and tests it. Alerts can start its investigations too. Komodor turns the AI SRE on for your account.
+4. **Is KAOP working?**: who is signed in, whether KAOP answers, and what waits to be sent.
 
 On a laptop where the plugin is signed in to KAOP, owners and admins are shown this command once.
+
+If another admin already connected your company, the menu says so first, with how many developers have joined. All admins share one setup, so you change it and do not connect again.
 
 If you belong to more than one KAOP account, check that the menu names the right one.
 
@@ -93,6 +96,8 @@ Ask “Who has joined?” in the admin menu. A developer who is silent for a day
 For each session: the developer and the laptop, the start and end, the repository and branch, the models and tokens, how Claude Code is paid for, and the names, times and results of the tools and subagents used. KAOP works out the cost from the tokens. It also records when each laptop was last active, with its plugin and Claude Code versions. The full list is in [Security](https://github.com/komodorio/kaop-plugin/blob/main/SECURITY.md).
 
 With metadata only, the default, prompts, replies, commands and file contents stay on the laptop.
+
+For a developer on a Claude plan, the plugin also asks Claude Code for its own usage report when a session starts and when it ends, and sends the extra usage part: on or off, the monthly limit, the amount used this month, and the currency. KAOP shows it next to the developer and uses the two readings to estimate what a session added. The read runs in the background, takes a few seconds, uses no tokens and reads no Claude login. Sessions that are open at the same time share one counter, so a session's amount is an estimate. A session on an API key or a cloud provider sends no reading.
 
 ## The gateway route
 

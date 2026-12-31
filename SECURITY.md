@@ -16,8 +16,9 @@ After that, for each session, including one that is still open or began before t
 - for each model request: its id, the model, the token counts, why it stopped, the service tier, the speed and the region
 - for each tool or subagent used: its id, name and MCP server, its times and result (worked, failed or blocked), and the rule that blocked it
 - when the conversation was compacted
+- for a developer on a Claude plan: whether extra usage is on, its monthly limit, the amount used this month and the currency, read from Claude Code's own usage report when a session starts and ends
 
-Starting a sign-in also sends the id of the Claude account, not its login. While Claude Code is used, the plugin also tells KAOP that the laptop is active, with the versions of the plugin and of Claude Code.
+Starting a sign-in also sends the id of the Claude account, not its login. While Claude Code is used, the plugin also tells KAOP that the laptop is active, with the versions of the plugin and of Claude Code, how it is paid for and the latest extra usage reading.
 
 This version does not send prompts, replies, commands, file contents or what a tool was given and answered.
 
@@ -32,4 +33,4 @@ This covers the plugin's session reports. KAOP's own tools, and the optional gat
 
 ## What it is not
 
-The plugin applies your account's KAOP rules to MCP tools. It is built never to stop Claude Code: when it fails, is too slow or has not read the rules yet, the tool runs. A repository that the developer trusts can also run its own hooks and settings in Claude Code. Do not use it as your only protection for a sensitive system.
+The plugin applies your account's KAOP rules to MCP tools. It is built never to stop Claude Code: when it fails, is too slow or has not read the rules yet, the tool runs. Someone who controls their laptop can also turn the plugin off, for example by changing its files. A repository that the developer trusts can also run its own hooks and settings in Claude Code. Do not use it as your only protection for a sensitive system.

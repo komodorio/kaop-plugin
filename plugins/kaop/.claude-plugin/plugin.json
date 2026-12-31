@@ -1,6 +1,6 @@
 {
   "name": "kaop",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "author": {"name": "Komodor"},
   "description": "Connect Claude Code to KAOP, Komodor's platform for AI agents: report sessions, apply your company's MCP rules, and work with your agents.",
   "hooks": "./hooks/claude-code.json"
